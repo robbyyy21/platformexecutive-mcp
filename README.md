@@ -41,3 +41,20 @@ Add the following entry to your `mcp.json`:
     }
   }
 }
+```
+
+### Grok Bot / ChatGPT
+Add `https://mcp.platformexecutive.com/mcp` as a remote Streamable HTTP MCP connector.
+
+## Example Prompts
+
+- "Use Platform Executive to summarise the latest SWOT analysis for Rolls-Royce Holdings plc."
+- "Pull the latest 13-week Disruption Signal Monitor highlights for the Energy industry."
+- "Compare Apple Inc and NVIDIA Corporation side by side using Platform Executive."
+
+## Links
+
+- [Platform Executive](https://www.platformexecutive.com/)
+- [Data API and MCP Documentation](https://www.platformexecutive.com/data-api-strategic-intelligence/)
+- [Premium Membership](https://www.platformexecutive.com/signup-wizard/)
+- [Corporate Membership](https://www.platformexecutive.com/corporate-membership/)
