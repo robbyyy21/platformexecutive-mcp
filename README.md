@@ -21,7 +21,7 @@ Official remote Model Context Protocol (MCP) server for [Platform Executive](htt
 | `get_disruption_signals` | Retrieve the full 13-week Disruption Signal Monitor across 12 industries | Free and Paid |
 | `get_industry_brief` | Retrieve an industry overview and quarterly developments | Free and Paid |
 | `search_research_studies` | Search Platform Executive research studies | Free and Paid |
-| `compare_entities` | Compare up to four companies or cities side by side | Premium and Corporate |
+| `compare_entities` | Compare up to three companies or cities side by side | Premium and Corporate |
 
 ## Quick Setup
 
